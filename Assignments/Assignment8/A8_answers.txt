@@ -1,0 +1,93 @@
+A/
+a - def add_tax(amount):
+b - amount
+c - price 
+d - price,total
+e - tax,amount
+f - TAX_RATE
+g - void 
+h - main()
+
+B/
+a - 5 
+b - 4
+c - 5
+d - 3,2
+e - 120 
+f - number between 1 to 6 
+
+C/
+C1.
+A
+B
+C
+
+
+C2.
+Hello
+Hello 
+
+C3.
+8
+5
+
+C4.
+7
+-7
+
+C5.
+25
+
+C6.
+first: 1
+second: 2
+global: 99
+
+C7.
+3
+
+C8.
+4 9
+
+D/
+D1.
+Can't call a function before you define it, Fix:
+
+def main():
+    print('Hello!')
+main()
+
+
+D2.
+The name is not a defined variable in the main() function, Fix:
+def main():
+    get_name()  
+    print(f'Hello {name}.')
+def get_name():
+    global name
+    name = input('Enter your name: ')
+main()
+
+D3.
+The score isn't defined outside the function, Fix:
+
+def set_score():
+    score = int(input('Enter your score: '))
+    return score
+
+score = set_score()
+print('Your score is', score)
+
+E/
+def rectangle_area(width, height):
+    area = width * height
+    return area 
+
+area = rectangle_area(5,3)
+print(area)
+
+area = rectangle_area(8,2)
+print(area)
+
+
+

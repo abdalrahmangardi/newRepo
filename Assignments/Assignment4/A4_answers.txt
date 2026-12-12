@@ -1,0 +1,67 @@
+A\
+a- A
+b- A
+c- B
+d- B 
+e- C
+f- D
+g- D
+h- F 
+
+
+B\
+a- You must have been employed for at least 2 years.
+b- You must earn at least $30,000 per year.
+c- You qualify for the loan.
+
+C\ 
+C1. 
+big 
+bigger 
+biggest
+
+C2. big
+
+C3. The difference lies in the conditions if/elif, With the first code, It will
+check the x in all 3 scenarios regardless if the first one was true or false, So it will print 
+"big" 
+"bigger"
+"biggest" 
+
+On the other hand, The second code checks the first time, If it is true, It doesn't go 
+to the other statements because they require the first "if" to be false, That's why it prints 
+"big"
+only.
+
+
+D\
+D1. D
+D2. D
+D3.
+ The bug is that we are checking with numbers that are higher than each other, So the condition
+written is wrong, When a number is typed (Say 70), The first condition is already met, So it will type 
+D instead of C, It will skip the correct condition.
+
+D4. if score >= 90:
+    print('A')
+elif score >= 80:
+    print('B')
+elif score >= 70:
+    print('C')
+elif score >= 60:
+    print('D')
+else:
+    print('F')
+
+E\
+E1. if temp < 0:
+    print('Freezing')
+elif temp < 15:
+    print('Cold')   
+elif temp < 25:
+    print('Pleasant')  
+else:
+    print('Hot')
+
+E2. Pleasant
+

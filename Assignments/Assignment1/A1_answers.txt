@@ -1,0 +1,62 @@
+A1\
+a- Event driven programming 
+b- logic programming
+c- Object oriented programming 
+d- Procedural Programming.
+e- Functional Programming
+f- Structured Programming
+
+
+A2\
+interpreted: It means the code is read by an interpreter and Translated
+then executed like a code immediately.
+
+Dynamically typed: It means the data types are defined during runtime and
+Not defined in code like C++ Int,Floats etc...
+
+A3\
+total_price : legal
+2nd_place : Illegal, You can't start a variable name with a number.
+first name : Illegal, Can't contain space, It's like using two names which is invalid 
+_count : legal 
+if : Illegal, if is a keyword, You can't use a keyword as a variable name.
+price$: Illegal, Can't contain special characters.
+Score2 : legal 
+class: Illegal, class is a keyword
+
+
+
+B\ 
+a = 42 --> int
+b = 42.0 --> float 
+c = '42' --> str
+d = 3 + 2j --> complex
+e = input('Age: ') # the user types 18 --> str
+f = int('18')--> int
+g = 10 / 2 --> float 
+h = 'True'--> bool
+
+
+C\ 
+1- Python-is-fun
+2- AB C
+3-
+Line 1
+Line 2
+Name:   Sara
+4- She said "Hi" and left.
+It's OK.
+5- C:\Users\Omar\notes.txt
+6- 
+color = 'red'
+color = 'blue'
+print(color)
+print('color')
+7- 
+Count is 15
+8- 
+Age? 20 
+201
+21
+
+

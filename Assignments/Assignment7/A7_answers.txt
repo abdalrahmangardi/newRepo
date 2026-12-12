@@ -1,0 +1,82 @@
+A\
+a - 0 1 2 3 4 
+b - 1 2 3 4 5 
+c - 2 4 6 8 10 
+d - 1 4 7
+e - 5 6 7 8 9 
+f - 0 5 10 15 
+g - 0 1 2 
+h - nothing
+
+B\
+B1. 7 
+B2. 6 
+B3. 5 
+B4. 5 
+B5. 3 
+B6. 12 
+
+C\ 
+C1.
+Hello, Ali
+Hello, Sara
+Hello, Omar
+Bye
+
+C2. 
+1 2 3 4 5
+Done
+
+C3. 
+Total: 10
+
+C4. 
+3
+2
+1
+Liftoff!
+
+C5.
+x is 10
+
+C6. 
+2 even
+4 even
+6 even
+
+C7. 
+*
+**
+***
+
+C8.
+24
+
+D\
+D1.
+the count variable never changes, Causing an infinite loop of printing 1, the fix:
+count = 1
+while count <= 5:
+    print(count)
+    count = count - 1
+
+D2. 
+It will not print 10 because the stop number in range() isn't included inside the loop, The fix:
+for i in range(1, 11):
+    print(i)
+
+D3.
+It won't add up the 5 scores, The total variable is set to 0 everytime the loop goes back,
+Put it outside the loop:
+total = 0
+for i in range(5):
+    score = float(input('Score: '))
+    total += score
+print('Total:', total)  
+
+E\
+E1.
+for i in range(0,10,2):
+    print(i)
+
+    

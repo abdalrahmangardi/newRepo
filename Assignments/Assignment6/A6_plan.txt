@@ -1,0 +1,90 @@
+initialize:
+accountBalance = 350.75
+correctPIN = 4321
+
+input: 
+Get the PIN from the user (userPIN) 
+
+check: 
+if
+userPIN != correctPIN, Print "Incorrect PIN. Your card has been retained."
+end the line, print "Thank you for banking with PyBank. Goodbye!" and stop.
+
+else 
+print:
+"1) Check balance
+2) Withdraw cash
+3) Deposit money"
+and then input: 
+choice, If choice == 1, check balance (print accountBalance variable)
+
+ elif choice == 2, Withdraw cash, input int amount, Then check:
+   if (amount is positive? ) and (amount is multiples of 20?) and (amount more than 500?) and (amount is less than accountBalance?)
+       yes? do:
+       accountBalance = accountBalance - amount
+       input askReceipt: "Would you like a receipt? (y/n): "
+       if  (askReceipt is 'y'?) or (askReceipt is 'Y'?)
+            yes? do:
+            print receipt(contains transaction, Amount, balance each on it's own line)
+            print "Thank you for banking with PyBank. Goodbye!"
+       else:
+       don't print receipt.
+       print "Thank you for banking with PyBank. Goodbye!"
+
+    no? do:   
+    elif (amount is negative ?)
+        yes? do:
+        print("can't input a negative amount")
+        print "Thank you for banking with PyBank. Goodbye!"
+
+    no? do:
+    elif (amount is NOT multiples of 20?) 
+        yes? do:   
+        print("Amount must be a multiple of $20")
+        print "Thank you for banking with PyBank. Goodbye!"
+    
+    no? do:
+    elif (amount less than 500?)
+        yes? do:
+        print("Amount must be more than 500.")
+        print "Thank you for banking with PyBank. Goodbye!"
+    
+
+
+
+
+
+elif choice == 3, Deposit money, input float amount, Then check: 
+     if (amount is positive?) and (amount less than 10000?)
+        yes? do:
+        accountBalance = accountBalance + amount
+           input askReceipt: "Would you like a receipt? (y/n): "
+        if  (askReceipt is 'y'?) or (askReceipt is 'Y'?)
+            yes? do:
+            print receipt(contains transaction, Amount, balance, each on it's own line)
+            print "Thank you for banking with PyBank. Goodbye!"
+        else:
+        don't print receipt.
+        print "Thank you for banking with PyBank. Goodbye!"
+
+        
+    no? do:
+    elif (amount is negative?) 
+        yes? do:
+        print("can't input a negative amount")
+        print "Thank you for banking with PyBank. Goodbye!"
+    no? do:
+    elif (amount less than 10000?)
+        yes? do:
+        print("Deposits over 10,000 must be made at a branch")
+        print "Thank you for banking with PyBank. Goodbye!"
+
+    else print "Invalid option."
+and print "Thank you for banking with PyBank. Goodbye!"
+
+
+ 
+
+
+
+

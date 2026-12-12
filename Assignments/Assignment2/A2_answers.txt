@@ -1,0 +1,56 @@
+A\
+
+a =  13
+a type :  <class 'int'>
+
+b =  20
+b type :  <class 'int'>
+
+c =  16
+c type :  <class 'int'>
+
+d =  5.0
+d type :  <class 'float'>
+
+e =  3
+e type :  <class 'int'>
+
+f =  2
+f type :  <class 'int'>
+
+g =  7
+g type :  <class 'int'>
+
+h =  9.0
+h type :  <class 'float'>
+
+B\
+
+a- 1234.57
+
+b- 1,234.57
+
+c- 1234.6
+
+d- 3 x 1235
+
+e- Total: $3,703.70
+
+d- 1,500,000
+
+
+C\ 
+
+a- can't multiply sequence by non-int of type 'str'
+pay = hours * rate --> pay = int(hours) * int(rate)
+
+b- can only concatenate str (not "float") to str
+print('Your average is ' + average) --> print('Your average is ', average)
+
+c- No bugs, But it won't display the number.
+quantity = int(input('How many kilograms? '))
+-->
+quantity = int(input('How many kilograms? '))
+print("The number of KGs is : ")
+
+

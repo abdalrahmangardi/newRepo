@@ -1,0 +1,73 @@
+a   colors[1] --> green
+b   colors[-1] --> orange
+c   len(colors) --> 6
+d   colors[6] --> list index out of range
+e   colors[2:4] --> ['blue', 'yellow']
+f   colors[:2] --> ['red', 'blue', 'purple']
+g   colors[1:6:2] --> ['green', 'yellow', 'orange']
+h   colors[-3:] --> ['yellow', 'purple', 'orange']
+
+B. 
+a - 5
+b - GOOD MORNING
+c - G00d m0rning
+d - 2024
+e - False
+f - 2
+
+C.
+C1.
+[1, 2, 3]
+[10, 20, 30]
+
+C2. 
+[99, 2, 3]
+[99, 2, 3]
+[1, 2, 3]
+
+C3.
+['Mona', 'Omar', 'Sara', 'Dina']
+['Dina', 'Mona', 'Omar', 'Sara']
+['Omar', 'Mona', 'Dina']
+
+C4.
+('Tue', 'Wed')
+5 Fri
+Thu
+Fri
+
+C5.
+[2, 5, 8]
+(2, 5, 8, 99)
+(2, 5, 2, 5)
+
+C6.
+[4, 5, 6]
+7
+Row 0: 6
+Row 1: 15
+
+C7.
+4
+b 12
+
+C8.
+sara ali
+SARA ALI
+5
+
+D.
+D1. The two lists reference the same memory spot, 
+to keep the original and store the new one in a new memory we use :
+prices = [20.0, 50.0, 80.0]
+sale_prices = [] + prices
+for index in range(len(sale_prices)):
+    sale_prices[index] = sale_prices[index] * 0.9
+print('Original:', prices)
+print('Sale:', sale_prices)
+
+D2. The list has 0,1,2 indexes, In the program we are including the 3,
+Which will show an error because there is no 3 spot index in the list.
+
+D3. The elements are case-sensitive, So 'Banana' isn't 'banana', Fix by typing 'banana' (it exists in the list)
+

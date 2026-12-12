@@ -1,0 +1,71 @@
+A\
+a - true 
+b - true 
+c - true 
+d - true 
+e - false 
+f - true 
+g - false 
+h - false 
+
+B\
+
+B1 - Missing a '=' so it should be :
+if score == 90:
+        
+B2 - Missing a ':' at the end of the condition so it should be :
+if x > 5: 
+
+B3 - Wrong indentation, the print should be pushed forward with a tab :
+if temp > 30:
+    print('Hot')
+
+B4 - Missing the "" or '' from the string "yes" so it should be : 
+if answer == "yes":
+
+B5 - Missing the conversion of variable age to int so it should be :
+age = int(input('Age: '))
+
+
+
+C\
+
+C1 - 
+A
+B
+
+C2 - 
+B
+
+C3 - 
+odd
+done 
+
+C4 - 
+No match 
+
+C5 - 
+Pass 
+Excellent 
+
+C6 - 
+Bigger: b 
+
+C7 - 
+It is October 
+Bye 
+
+C8 - 
+Balance: 100
+
+
+D\
+
+a - number < 0
+b - age >= 18
+c - name != 'admin'
+d - 7/number 
+e - total > budget 
+f - answer == 'yes'
+
+
